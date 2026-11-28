@@ -33,5 +33,5 @@ Output is byte-identical either way; `core/test/run_tests.sh` checks 1 and 4 job
 * Tickets embedded in an NSP are used automatically (common titlekey type). Personalised tickets are not supported.
 * Not supported: NSZ/XCZ (compressed), NCA0, sparse/compressed NCAs.
 * DLC: listed under the base game it belongs to; if several versions of the same DLC are present the newest is used. DLC files without the base game in your library are not shown.
-* Android 11+ won't let you pick the storage root or Download as the output folder – choose a subfolder xxxyxxx
+* Android 11+ won't let you pick the storage root or Download as the output folder – choose a subfolder xxxyxxxzzz
 * .
